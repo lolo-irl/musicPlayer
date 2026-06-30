@@ -1,0 +1,134 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    background-image: linear-gradient(#a9331c, #6b2417, #2a120f, #0d0808);
+    color: white;
+    font-family: sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.5rem;
+}
+
+button {
+    background-color: inherit;
+    color: inherit;
+    border: none;
+    cursor: pointer;
+}
+
+.music-container {
+    width: min(100%, 560px);
+    padding: 2rem;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.06);
+    backdrop-filter: blur(12px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.25);
+}
+
+.player-header {
+    margin-bottom: 1.5rem;
+}
+
+.playlist-title {
+    margin: 0;
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.cover-wrapper {
+    margin: 0 0 1.5rem;
+}
+
+.cover-image {
+    display: block;
+    width: 100%;
+    max-width: 450px;
+    height: auto;
+    aspect-ratio: 1;
+    object-fit: cover;
+    border-radius: 15px;
+    margin: 0 auto;
+}
+
+.song-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin: 1.5rem 0 1rem;
+    gap: 1rem;
+}
+
+.song-info {
+    min-width: 0;
+}
+
+.song-name {
+    margin: 0 0 0.25rem;
+    font-size: 1.5rem;
+    font-weight: bold;
+}
+
+.band-name {
+    margin: 0;
+}
+
+.light-color {
+    color: rgba(247, 248, 248, 0.65);
+}
+
+.progress-section {
+    margin: 1rem 0 1.5rem;
+}
+
+.progress-bar {
+    background-color: rgba(247, 248, 248, 0.55);
+    height: 3px;
+    width: 100%;
+    border-radius: 15px;
+    cursor: pointer;
+}
+
+.progress-bar-fill {
+    --progress: 0%;
+    background-color: white;
+    height: inherit;
+    width: var(--progress);
+    border-radius: inherit;
+}
+
+.time-box {
+    display: flex;
+    justify-content: space-between;
+    font-size: 0.85rem;
+    margin-top: 0.5rem;
+}
+
+.bottom-controls {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.button {
+    font-size: 1.5rem;
+    padding: 0.25rem;
+}
+
+.button-navigate {
+    font-size: 3rem;
+}
+
+.button-biggest {
+    font-size: 4rem;
+}
+
+.button-active {
+    color: rgb(72, 211, 72);
+}

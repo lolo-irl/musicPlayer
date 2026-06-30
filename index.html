@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tocador de Música</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"/>
+    <link rel="stylesheet" href="./style/style.css" />
+  </head>
+  <body>
+    <main class="music-container">
+      <header class="player-header">
+        <h1 class="playlist-title" id="playlist-title">Playlist Top</h1>
+      </header>
+
+      <figure class="cover-wrapper">
+        <img class="cover-image" id="cover" alt="Capa do álbum" />
+      </figure>
+
+      <audio class="audio-player" id="audio"></audio>
+
+      <section class="song-meta" aria-label="Informações da música">
+        <div class="song-info">
+          <h2 class="song-name" id="song-name">Nome da música</h2>
+          <p class="band-name light-color" id="band-name">Nome da banda</p>
+        </div>
+        <button class="button light-color" id="like" type="button" aria-label="Curtir música">
+          <i class="bi bi-heart" aria-hidden="true"></i>
+        </button>
+      </section>
+
+      <section class="progress-section" aria-label="Progresso da música">
+        <div class="progress-bar" id="progress-container">
+          <div class="progress-bar-fill" id="current-progress"></div>
+        </div>
+        <div class="time-box">
+          <span class="song-time" id="song-time">00:00:00</span>
+          <span class="total-time" id="total-time">00:00:00</span>
+        </div>
+      </section>
+
+      <nav class="bottom-controls" aria-label="Controles de reprodução">
+        <button class="button button-active" id="shuffle" type="button" aria-label="Embaralhar">
+          <i class="bi bi-shuffle" aria-hidden="true"></i>
+        </button>
+        <button class="button button-navigate" id="previous" type="button" aria-label="Música anterior">
+          <i class="bi bi-skip-start" aria-hidden="true"></i>
+        </button>
+        <button class="button button-biggest" id="play" type="button" aria-label="Reproduzir ou pausar">
+          <i class="bi bi-play-circle-fill" aria-hidden="true"></i>
+        </button>
+        <button class="button button-navigate" id="next" type="button" aria-label="Próxima música">
+          <i class="bi bi-skip-end" aria-hidden="true"></i>
+        </button>
+        <button class="button" id="repeat" type="button" aria-label="Repetir">
+          <i class="bi bi-repeat" aria-hidden="true"></i>
+        </button>
+      </nav>
+    </main>
+
+    <script src="./script/script.js"></script>
+  </body>
+</html>
